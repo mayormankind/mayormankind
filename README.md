@@ -6,7 +6,7 @@
 
 ### Building things, understanding how they work and making them better.
 
-[Portfolio](https://mayowamakinde.dev) · [LinkedIn](https://www.linkedin.com/in/mayowa-makinde-4670a51bb) · [X](https://x.com/RedMoonCoder)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mayowamakinde.dev-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mayowamakinde.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayowa%20Makinde-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayowa-makinde-4670a51bb) [![X](https://img.shields.io/badge/X-%40RedMoonCoder-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RedMoonCoder)
 
 </div>
 
@@ -49,19 +49,19 @@ More projects and experiments can be found throughout my repositories.
 
 **Frontend**
 
-React · Next.js · TypeScript · JavaScript · Tailwind CSS
+[![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev) [![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)](https://nextjs.org) [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org) [![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/en-US/docs/Web/JavaScript) [![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)](https://tailwindcss.com)
 
 **Backend**
 
-Node.js · Python · FastAPI · Express · REST APIs
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)](https://nodejs.org) [![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://www.python.org) [![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com) [![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)](https://expressjs.com) ![REST APIs](https://img.shields.io/badge/REST%20APIs-2563eb?style=for-the-badge)
 
 **Data & Storage**
 
-PostgreSQL · Supabase · Prisma · Firebase · SQL · MySQL
+[![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)](https://www.postgresql.org) [![Supabase](https://img.shields.io/badge/Supabase-181818?style=for-the-badge&logo=supabase&logoColor=3FCF8E)](https://supabase.com) [![Prisma](https://img.shields.io/badge/Prisma-2D3748?style=for-the-badge&logo=prisma&logoColor=white)](https://www.prisma.io) [![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)](https://firebase.google.com) ![SQL](https://img.shields.io/badge/SQL-2563eb?style=for-the-badge) [![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)](https://www.mysql.com)
 
 **Tools & Workflow**
 
-Git · GitHub · VS Code · Figma
+[![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com) [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mayormankind) [![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)](https://code.visualstudio.com) [![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)](https://www.figma.com)
 
 ## Currently exploring
 
@@ -76,7 +76,7 @@ I'm always interested in meaningful conversations, interesting engineering probl
 
 <div align="center">
 
-[Portfolio](https://mayowamakinde.dev) · [LinkedIn](https://www.linkedin.com/in/mayowa-makinde-4670a51bb) · [X](https://x.com/RedMoonCoder)
+[![Portfolio](https://img.shields.io/badge/Portfolio-mayowamakinde.dev-2563eb?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mayowamakinde.dev) [![LinkedIn](https://img.shields.io/badge/LinkedIn-Mayowa%20Makinde-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mayowa-makinde-4670a51bb) [![X](https://img.shields.io/badge/X-%40RedMoonCoder-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/RedMoonCoder)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=100&section=footer&color=0:0f172a,100:2563eb" width="100%" alt="Footer"/>
 
